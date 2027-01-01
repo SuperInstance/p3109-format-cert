@@ -1,0 +1,24 @@
+[package]
+name = "p3109-format-cert"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+publish = false
+description = "Named-format receipt for IEEE P3109 draft arithmetic formats: bitwidth K, precision P, signedness, domain, saturation versus overflow, and conversion to a named IEEE format. Draft-format receipt, not a compliance stamp."
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/SuperInstance/p3109-format-cert"
+readme = "README.md"
+keywords = ["ieee-p3109", "arithmetic", "certificate", "dyadic", "verification"]
+categories = ["mathematics", "science"]
+
+[dependencies]
+determinism-cert = "=0.1.3"
+dyadic-exact = "=0.1.0"
+honest-core = "=0.1.2"
+
+[lib]
+name = "p3109_format_cert"
+path = "src/lib.rs"
+
+# Standalone: never pulled into a parent workspace.
+[workspace]
