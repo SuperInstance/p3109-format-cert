@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.1 — 2027-01-01
+
+Prose hygiene patch. No code change. Present-tense unpublished claims
+are corrected to publication truth: `p3109-format-cert` 0.1.0 is live on crates.io.
+Historical build-session measurements stay. `src/` and `tests/` are unchanged.
+This crate became live after the sweep freeze (published 2027-01-01T05:20:44Z).
+
 ## 0.1.0 — 2027-01-01
 
 - Named-format receipt for one IEEE P3109 draft descriptor.
@@ -11,4 +18,4 @@
 - determinism-cert 0.1.3 bitwise re-derive; honest-core 0.1.2 verdicts.
 - FLoPS and FloatLib witness stages recorded as CouldNotLook.
 - Pre-registered kills K-OUTSIDE, K-COMPLIANT, K-CLEAN, K-DRAFT, K-SAT, K-FORMAT, K-IEEE.
-- MSRV 1.75. `publish = false`.
+- MSRV 1.75. `publish = false` at the 0.1.0 session; subsequently published on crates.io.
