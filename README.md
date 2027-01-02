@@ -47,4 +47,8 @@ assert!(!certificate
 - FLoPS and FloatLib were not rebuilt here.
 - Stochastic rounding is out of scope.
 - MSRV 1.75, inherited from determinism-cert 0.1.3.
-- `publish = false`.
+- `publish = false` at the 0.1.0 session. Subsequently published on crates.io (max 0.1.0 at this prose correction).
+
+## License
+
+MIT OR Apache-2.0 — see [`LICENSE-MIT`](LICENSE-MIT) and [`LICENSE-APACHE`](LICENSE-APACHE).
